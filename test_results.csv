@@ -1,0 +1,21 @@
+File,Expected Category,Passed,Composite Score,Blur Score,Brightness,Glare Fraction,ROI Fraction,Ridge Score,Guidance
+blur_01.png,blurry,False,63.1,4.65,75.9,0.0127,0.2523,1866.72,Image is too blurry. Hold your camera steady and re-focus.
+blur_02.png,blurry,False,61.5,4.22,41.18,0.0057,0.2595,2015.42,Image is too blurry. Hold your camera steady and re-focus.
+blur_03.png,blurry,False,68.5,4.96,91.31,0.0114,0.7548,1975.12,Image is too blurry. Hold your camera steady and re-focus.
+blur_04.png,blurry,False,67.7,4.39,87.21,0.0,0.2457,1615.23,Image is too blurry. Hold your camera steady and re-focus.
+blur_05.png,blurry,False,66.8,4.91,80.93,0.0,0.2414,2186.65,Image is too blurry. Hold your camera steady and re-focus.
+dark_01.png,dark,False,71.9,67.58,16.33,0.0,0.1969,422.89,Lighting is too dark. Turn on flash or move to a brighter area.
+dark_02.png,dark,False,68.3,51.04,13.2,0.0,0.2096,214.17,Lighting is too dark. Turn on flash or move to a brighter area.
+dark_03.png,dark,False,45.8,27.67,15.56,0.0155,0.0255,422.14,Lighting is too dark. Turn on flash or move to a brighter area.
+dark_04.png,dark,False,70.2,67.86,19.79,0.0056,0.1891,520.51,Lighting is too dark. Turn on flash or move to a brighter area.
+dark_05.png,dark,False,73.0,65.4,19.86,0.0,0.2147,550.42,Lighting is too dark. Turn on flash or move to a brighter area.
+glare_01.png,glare,False,74.0,88.13,79.01,0.0843,0.2661,4099.28,Glare detected. Tilt your finger slightly.
+glare_02.png,glare,False,77.1,115.92,77.08,0.0586,0.2713,3795.94,Glare detected. Tilt your finger slightly.
+glare_03.png,glare,False,81.7,89.97,91.15,0.0278,0.2525,2631.9,Image is too blurry. Hold your camera steady and re-focus.
+glare_04.png,glare,False,74.3,88.49,87.33,0.0792,0.2535,3660.53,Glare detected. Tilt your finger slightly.
+glare_05.png,glare,False,74.5,82.16,92.8,0.0787,0.2718,3309.33,Glare detected. Tilt your finger slightly.
+good_01.png,good,True,88.7,188.68,119.49,0.0168,0.2212,1041.63,Good capture - Ready for processing.
+good_02.png,good,True,89.3,159.17,106.97,0.0099,0.2217,1005.31,Good capture - Ready for processing.
+good_03.png,good,True,85.7,137.6,101.82,0.0209,0.2257,971.36,Good capture - Ready for processing.
+good_04.png,good,True,88.4,170.17,46.09,0.0,0.2705,2725.25,Good capture - Ready for processing.
+good_05.png,good,True,86.6,178.2,99.39,0.0197,0.2374,1148.58,Good capture - Ready for processing.
