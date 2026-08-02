@@ -253,7 +253,7 @@ https://fingerprint-quality-control.streamlit.app/
 
 # 👨‍💻 Author
 
-Appanna Sadu
+vamsi Krishna Pagoti
 
 Contactless Fingerprint Quality Control System
 
