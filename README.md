@@ -247,6 +247,10 @@ Good capture - Ready for processing.
 
 ---
 
+assess link
+
+https://fingerprint-quality-control.streamlit.app/
+
 # 👨‍💻 Author
 
 Appanna Sadu
